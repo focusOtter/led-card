@@ -47,7 +47,7 @@ Cricut-cut cardstock greeting card with sewn LED sequins, conductive thread, and
 ## Assets
 
 - **Google Drive asset folder:** https://drive.google.com/drive/folders/1xM-4NR6xNa6d3tBrJYqgjLbeyvVE3NDF
-- **GitHub Project board:** _Adding link once GitHub Project board is created_
+- **GitHub Project board:** https://github.com/orgs/focusOtter/projects/6
 
 ## Ownership
 

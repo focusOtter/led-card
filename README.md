@@ -3,7 +3,7 @@
 Cricut-cut cardstock greeting card with sewn LED sequins, conductive thread, and a sewable CR2032 coin-cell holder.
 
 - **Project plan:** [docs/PLAN.md](docs/PLAN.md)
-- **Project board:** _Adding link once GitHub Project board is created_
+- **Project board:** [Cricut LED Card board](https://github.com/orgs/focusOtter/projects/6)
 - **Issues:** [focusOtter/led-card/issues](https://github.com/focusOtter/led-card/issues)
 - **Assets (Google Drive):** [Cricut LED Card folder](https://drive.google.com/drive/folders/1xM-4NR6xNa6d3tBrJYqgjLbeyvVE3NDF)
 
